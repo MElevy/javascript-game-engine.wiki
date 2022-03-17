@@ -22,3 +22,4 @@ game.start(() => {
   myRect.x += 1; // Move the rectangle to the right
   myRect.draw(); // Draw the rectangle
 })</pre>
+And there you have it: the basics of the game engine
