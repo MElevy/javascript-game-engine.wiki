@@ -12,13 +12,13 @@ game.start(() => {
 ## Adding a rectangle
 To add a rectangle we have to make a new instance of the _Rect_ class:
 <pre lang="javascript">const game = new Game();
-const myRect = new Rect(0, 0, 50, 50, "red"); // Rect(x, y, width, height, fillColor)
+const myRect = new Rect(game, 0, 0, 50, 50, "red"); // Rect(gameObj, x, y, width, height, fillColor)
 game.start(() => {
   myRect.draw(); // draw the rectangle
 })</pre>
 ### Moving the rectangle
 <pre lang="javascript">const game = new Game(); // Create game instance
-const myRect = new Rect(0, 0, 50, 50, "red"); // Rect(x, y, width, height, fillColor)
+const myRect = new Rect(game, 0, 0, 50, 50, "red"); // Rect(gameObj, x, y, width, height, fillColor)
 game.start(() => {
   myRect.x += 1; // Move the rectangle to the right
   myRect.draw(); // Draw the rectangle
