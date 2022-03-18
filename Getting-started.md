@@ -15,7 +15,6 @@ const myRect = new Rect(game, 0, 0, 50, 50, "red"); // Rect(gameObj, x, y, width
 game.start(() => {
   myRect.draw(); // draw the rectangle
 })</pre>
-<a href="https://github.com/MElevy/javascript-game-engine/wiki/Making-a-simple-game" style="padding:5px;margin:5px;color:white;background-color:16a814;">Next</a>
 ### Moving the rectangle
 <pre lang="javascript">const game = new Game(); // Create game instance
 const myRect = new Rect(game, 0, 0, 50, 50, "red"); // Rect(gameObj, x, y, width, height, fillColor)
@@ -24,3 +23,4 @@ game.start(() => {
   myRect.draw(); // Draw the rectangle
 })</pre>
 And there you have it: the basics of the game engine
+<a href="https://github.com/MElevy/javascript-game-engine/wiki/Making-a-simple-game" style="padding:5px;margin:5px;color:white;background-color:16a814;text-decoration:none;">Next</a>
