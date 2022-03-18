@@ -17,7 +17,8 @@ game.start(() => {
   myRect.draw(); // draw the rectangle
 })</pre>
 ### Moving the rectangle
-<pre lang="javascript">...
+<pre lang="javascript">const game = new Game(); // Create game instance
+const myRect = new Rect(0, 0, 50, 50, "red"); // Rect(x, y, width, height, fillColor)
 game.start(() => {
   myRect.x += 1; // Move the rectangle to the right
   myRect.draw(); // Draw the rectangle
