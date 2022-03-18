@@ -23,4 +23,3 @@ game.start(() => {
   myRect.draw(); // Draw the rectangle
 })</pre>
 And there you have it: the basics of the game engine
-<a href="https://github.com/MElevy/javascript-game-engine/wiki/Making-a-simple-game" class="fg-white">Next</a>
