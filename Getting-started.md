@@ -1,4 +1,3 @@
-# Getting started
 ## Creating the game class
 Before we begin, we have to embed the game engine's script into the html, to do this we write <pre lang="html"><script src="path/to/game.js"></script></pre> in your html. 
 
